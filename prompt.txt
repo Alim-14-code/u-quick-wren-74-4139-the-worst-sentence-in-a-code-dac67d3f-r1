@@ -1,0 +1,5 @@
+[BODY]
+Build + submit R1 make.fun u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f ("The Worst Sentence in a Code Review", $2 total, top 8 dibayar: 1st $0.64, 2nd $0.45, 3rd $0.31, 4th $0.22, 5th $0.15, 6th $0.11, 7th $0.07, 8th $0.05; FREE; opensAt 6 Des 23:05 WIB — sudah lewat saat cron ini jalan, jadi JANGAN build sebelum opensAt terlewati; deadline 7 Des 23:05 WIB).
+
+Tugas: SATU BARIS teks — kalimat terburuk yang bisa didengar saat code review (program/v1, tulis teks ke /output/entry.txt). Entry WAJIB original + distinctive (risiko eksklusi teks identik TINGGI — jangan pakai frasa klise/generik yang mungkin sudah dipakai akun lain).
+[END BODY]
